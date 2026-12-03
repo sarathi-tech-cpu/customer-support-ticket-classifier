@@ -1,0 +1,94 @@
+text,category,priority
+how can i add two new team members with read-only permissions to workspace #13220?,Account,Low
+how do i update my billing address and credit card details for cycle #12947?,Billing,Low
+dashboard is completely down and checkout page fails to load for session #11701.,Technical,High
+how can i add two new team members with read-only permissions to workspace #13584?,Account,Low
+"received damaged laptop screen in package #13787, need urgent replacement.",Shipping,High
+please update my profile display name and notification preferences for user #11225.,Account,Low
+how do i update my billing address and credit card details for cycle #10217?,Billing,Low
+unable to download gst tax invoice for last month order #13661.,Billing,Medium
+"charged twice for my monthly subscription on invoice #11456, need immediate refund.",Billing,High
+"wrong item size shipped in order #10525, requesting exchange pickup.",Shipping,Medium
+cannot view my billing invoices after changing my account login email for #14186.,Account,Medium
+tracking status for shipment #13430 has been stuck in transit for 5 days.,Shipping,Medium
+push notifications are delayed by two hours on android devices for build #13171.,Technical,Medium
+export to csv report times out whenever date range exceeds 30 days on job #10434.,Technical,Medium
+mobile app crashes immediately on startup after installing version 3.0.2 (log #11330).,Technical,High
+express order #13598 marked delivered but package never arrived at my address.,Shipping,High
+unable to download gst tax invoice for last month order #10203.,Billing,Medium
+please update my profile display name and notification preferences for user #13591.,Account,Low
+password reset link says expired right after requesting it for ticket #13752.,Account,Medium
+promo code discount was not applied at checkout for order #11302.,Billing,Medium
+"received damaged laptop screen in package #13059, need urgent replacement.",Shipping,High
+account suspended due to payment failure on ref #10196 even though auto-debit succeeded.,Billing,High
+password reset link says expired right after requesting it for ticket #10658.,Account,Medium
+production api returning 500 internal server error on request #10959 and blocking users.,Technical,High
+"suspicious login detected from unknown location on alert #13199, please secure my account.",Account,High
+charged extra shipping fee on order #14151 after changing delivery address.,Shipping,Medium
+unable to download gst tax invoice for last month order #11659.,Billing,Medium
+account suspended due to payment failure on ref #11834 even though auto-debit succeeded.,Billing,High
+"suspicious login detected from unknown location on alert #10105, please secure my account.",Account,High
+dark mode toggle resets back to light theme after refreshing browser session #10994.,Technical,Low
+how do i update my billing address and credit card details for cycle #11673?,Billing,Low
+account suspended due to payment failure on ref #12198 even though auto-debit succeeded.,Billing,High
+dark mode toggle resets back to light theme after refreshing browser session #12268.,Technical,Low
+production api returning 500 internal server error on request #10595 and blocking users.,Technical,High
+"wrong item size shipped in order #10343, requesting exchange pickup.",Shipping,Medium
+how do i update my billing address and credit card details for cycle #10945?,Billing,Low
+password reset link says expired right after requesting it for ticket #13570.,Account,Medium
+payment page throws timeout error when submitting card details for order #14011.,Technical,High
+unauthorized payment of rs 1499 deducted from my card on ref #13465 without approval.,Billing,High
+tracking status for shipment #10518 has been stuck in transit for 5 days.,Shipping,Medium
+unable to download gst tax invoice for last month order #12933.,Billing,Medium
+export to csv report times out whenever date range exceeds 30 days on job #12072.,Technical,Medium
+account suspended due to payment failure on ref #12562 even though auto-debit succeeded.,Billing,High
+password reset link says expired right after requesting it for ticket #13206.,Account,Medium
+"wrong item size shipped in order #10707, requesting exchange pickup.",Shipping,Medium
+cannot view my billing invoices after changing my account login email for #14228.,Account,Medium
+do you offer international shipping to singapore for bulk order #11995?,Shipping,Low
+checkout failed with payment gateway error and my order #14214 is stuck.,Billing,High
+"suspicious login detected from unknown location on alert #12653, please secure my account.",Account,High
+minor ui alignment issue on the settings page when viewed on tablet build #10819.,Technical,Low
+please explain the extra service fee listed on my recent statement #11316.,Billing,Low
+cannot view my billing invoices after changing my account login email for #14270.,Account,Medium
+please update my profile display name and notification preferences for user #11043.,Account,Low
+locked out of my admin account and two-factor authentication otp is not arriving for ref #13010.,Account,High
+do you offer international shipping to singapore for bulk order #12177?,Shipping,Low
+dashboard is completely down and checkout page fails to load for session #12975.,Technical,High
+locked out of my admin account and two-factor authentication otp is not arriving for ref #11008.,Account,High
+minor ui alignment issue on the settings page when viewed on tablet build #10273.,Technical,Low
+unauthorized payment of rs 1499 deducted from my card on ref #13647 without approval.,Billing,High
+dark mode toggle resets back to light theme after refreshing browser session #13724.,Technical,Low
+express order #11414 marked delivered but package never arrived at my address.,Shipping,High
+"wrong item size shipped in order #12709, requesting exchange pickup.",Shipping,Medium
+push notifications are delayed by two hours on android devices for build #11351.,Technical,Medium
+password reset link says expired right after requesting it for ticket #11568.,Account,Medium
+unable to access paid subscription features after renewing plan #14291.,Account,High
+can i change the delivery time slot for upcoming order #12898?,Shipping,Low
+mobile app crashes immediately on startup after installing version 2.4.1 (log #13696).,Technical,High
+export to csv report times out whenever date range exceeds 30 days on job #11708.,Technical,Medium
+minor ui alignment issue on the settings page when viewed on tablet build #12821.,Technical,Low
+do you offer international shipping to singapore for bulk order #12359?,Shipping,Low
+export to csv report times out whenever date range exceeds 30 days on job #13164.,Technical,Medium
+unable to access paid subscription features after renewing plan #14081.,Account,High
+please explain the extra service fee listed on my recent statement #11680.,Billing,Low
+how can i add two new team members with read-only permissions to workspace #12674?,Account,Low
+mobile app crashes immediately on startup after installing version 4.2.0 (log #11512).,Technical,High
+can i change the delivery time slot for upcoming order #11624?,Shipping,Low
+export to csv report times out whenever date range exceeds 30 days on job #12800.,Technical,Medium
+express order #11960 marked delivered but package never arrived at my address.,Shipping,High
+checkout failed with payment gateway error and my order #14172 is stuck.,Billing,High
+do you offer international shipping to singapore for bulk order #12905?,Shipping,Low
+dark mode toggle resets back to light theme after refreshing browser session #10630.,Technical,Low
+unauthorized payment of rs 999 deducted from my card on ref #10553 without approval.,Billing,High
+promo code discount was not applied at checkout for order #10210.,Billing,Medium
+"received damaged laptop screen in package #10693, need urgent replacement.",Shipping,High
+please explain the extra service fee listed on my recent statement #10406.,Billing,Low
+tracking link in order confirmation email opens a broken 404 page for #14284.,Technical,Medium
+please update my profile display name and notification preferences for user #13227.,Account,Low
+"charged twice for my monthly subscription on invoice #13458, need immediate refund.",Billing,High
+dashboard is completely down and checkout page fails to load for session #13339.,Technical,High
+payment page throws timeout error when submitting card details for order #14263.,Technical,High
+"suspicious login detected from unknown location on alert #12107, please secure my account.",Account,High
+mobile app crashes immediately on startup after installing version 3.0.2 (log #11694).,Technical,High
+"wrong item size shipped in order #13801, requesting exchange pickup.",Shipping,Medium
